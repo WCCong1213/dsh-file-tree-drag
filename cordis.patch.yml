@@ -1,0 +1,4 @@
+# dsh-file-tree-drag bundle patch: mount the workspace file-tree drag plugin.
+- insert:
+    - id: file-tree-drag
+      name: 'dsh-file-tree-drag'
